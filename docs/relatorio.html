@@ -78,7 +78,7 @@ resolvendo essas barreiras.</p>
 <figure class="lado-estreito">
   <img src="img/inicio-computador.png" alt="Tela inicial no computador" />
   <img src="img/inicio-celular.png" alt="Tela inicial no celular" />
-  <figcaption>Tela inicial no computador e no celular: faixa gov.br com controles de acessibilidade, botão principal grande, ajuda humana (Central 135) sempre à vista.</figcaption>
+  <figcaption>Tela inicial no computador e no celular: faixa gov.br com controles de acessibilidade, botão principal grande, ajuda humana (Central 135) sempre à vista e uma foto real, com o crédito escrito no canto.</figcaption>
 </figure>
 
 <h3>Dificuldades do idoso e o que fizemos</h3>
@@ -294,6 +294,37 @@ senha de novo — uma tarefa difícil para muitos idosos (WCAG 3.3.4, prevençã
 <tr><td>Botão “Avisos” com selo “1”</td><td><code>aria-label="Avisos: 1 não lido"</code></td><td>O número do selo é só visual; o nome falado inclui a contagem.</td></tr>
 </table>
 
+<div class="titulo-widget">
+<h3>Imagens reais e seus créditos</h3>
+<p>O fluxo usa imagens reais. A origem de cada uma está escrita no canto
+da própria imagem e repetida no rodapé, e toda imagem tem texto alternativo
+(WCAG 1.1.1):</p>
+<table>
+<tr><th style="width:18%">Imagem</th><th style="width:22%">Origem</th><th>Texto alternativo</th></tr>
+<tr><td>Logo do INSS</td><td>Marca oficial do INSS (gov.br)</td><td><code>alt</code> “INSS — Instituto Nacional do Seguro Social”, ou <code>alt=""</code> quando o nome já está escrito ao lado.</td></tr>
+<tr><td>Senhora usando o celular (tela inicial)</td><td>Foto de Vitaly Gariev no Unsplash (licença gratuita)</td><td><code>alt</code> “Senhora de cabelo loiro curto e blusa rosa, sentada no sofá de casa, sorrindo enquanto usa o celular”. O crédito é uma legenda (<code>figcaption</code>) sobre a foto, lida pelo leitor de tela.</td></tr>
+<tr><td>Avatar da Helô (área logada)</td><td>Ilustração em SVG gerada por IA (Claude, da Anthropic)</td><td>SVG não tem <code>alt</code>: usamos <code>role="img"</code> + <code>aria-label</code> “Ilustração da Helô: mulher de pele morena e cabelo escuro, com blusa azul”. Legenda “Gerada por IA” logo abaixo.</td></tr>
+</table>
+</div>
+<figure>
+  <img src="img/ajuda-helo.png" alt="Bloco Converse com a Helô, com o avatar e a legenda Gerada por IA, ao lado da caixa da Central 135" />
+  <figcaption>Área logada: o avatar da Helô com a legenda “Gerada por IA” logo abaixo.</figcaption>
+</figure>
+
+<h3>Rodapé sem links mortos</h3>
+<p>Todo link do rodapé leva a um lugar real, e o próprio texto avisa quando
+a página abre fora do site. Assim ninguém é levado para outro lugar sem
+saber (WCAG 3.2.5):</p>
+<ul>
+  <li><strong>Declaração de acessibilidade (PDF, abre em outra aba):</strong> este relatório.</li>
+  <li><strong>Termos de uso e privacidade (abre o site oficial):</strong> o termo de uso do gov.br.</li>
+  <li><strong>Encontrar uma agência (abre o site oficial):</strong> os canais de atendimento do INSS.</li>
+</ul>
+<figure>
+  <img src="img/rodape.png" alt="Rodapé com a marca do INSS, a Central 135, os três links e a linha de créditos das imagens" />
+  <figcaption>Rodapé com os links reais e a linha “Imagens: logo do INSS (gov.br); foto de Vitaly Gariev no Unsplash; ilustração da Helô gerada por IA”.</figcaption>
+</figure>
+
 <h2>4. Princípios da WCAG aplicados</h2>
 <table>
 <tr><th style="width:18%">Princípio</th><th>O que fizemos</th></tr>
@@ -343,6 +374,7 @@ logada</strong> não estavam no protótipo.</p>
 <tr><th style="width:45%">Figma</th><th>Versão final</th></tr>
 <tr><td>Logo e título centralizados, em coluna única</td><td>Faixa de destaque com o fio verde, amarelo e azul da marca; duas colunas no computador</td></tr>
 <tr><td>“Ainda não tenho conta: criar agora” como botão contornado</td><td>Link dentro do bloco “O que é a conta gov.br?”</td></tr>
+<tr><td>Sem foto</td><td>Foto de uma senhora usando o celular, com o crédito no canto da imagem</td></tr>
 <tr><td>Passos de entrada em lista numerada simples</td><td>Números em círculos azuis, mais fáceis de acompanhar</td></tr>
 <tr><td><strong>Avisos em carrossel</strong> com Anterior / Próximo e “Aviso 1 de 4”</td><td><strong>Avisos em abas</strong> (<code>tablist</code>), todos os assuntos à vista. O carrossel escondia os avisos seguintes e obrigava a passar um por um</td></tr>
 <tr><td>Seção “Serviços” com “Encontre uma Agência” e “Ver todos os serviços”</td><td>“Serviços que não precisam de senha”, com “Consultar Pedido” no lugar de “Encontre uma Agência”; grade de 3 colunas no computador</td></tr>
@@ -368,7 +400,8 @@ logada</strong> não estavam no protótipo.</p>
   <li><strong>Menu com subitens</strong> (<code>menubar</code>).</li>
   <li><strong>Confirmação ao sair</strong> (<code>dialog</code>).</li>
   <li><strong>Versão para computador</strong>: o Figma tinha só celular.</li>
-  <li>Fonte <strong>Atkinson Hyperlegible</strong> e <strong>rodapé completo</strong>.</li>
+  <li>Fonte <strong>Atkinson Hyperlegible</strong> e <strong>rodapé completo</strong>, com links reais e os créditos das imagens.</li>
+  <li><strong>Imagens reais</strong>: foto do Unsplash na tela inicial e avatar da Helô gerado por IA.</li>
 </ul>
 </div>
 <div>
