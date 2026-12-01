@@ -42,23 +42,30 @@ const SERVICOS = [
   },
 ];
 
-/** Ilustração da assistente: decorativa, o nome já está no texto ao lado. */
+/**
+ * Ilustração da Helô, desenhada em SVG por IA (Claude). Tem texto
+ * alternativo (role="img" + aria-label) e o crédito escrito logo abaixo dela.
+ */
 function AvatarHelo() {
   return (
-    <svg
-      className="assistente__avatar"
-      viewBox="0 0 64 64"
-      aria-hidden="true"
-      focusable="false"
-    >
-      <circle cx="32" cy="32" r="32" fill="#e8f0fc" />
-      <circle cx="32" cy="26" r="11" fill="#8d5524" />
-      <path
-        d="M21 25a11 11 0 0 1 22 0c0-8-4-13-11-13s-11 5-11 13z"
-        fill="#3b2314"
-      />
-      <path d="M11 60a21 21 0 0 1 42 0z" fill="#1351b4" />
-    </svg>
+    <figure className="assistente__figura">
+      <svg
+        className="assistente__avatar"
+        viewBox="0 0 64 64"
+        role="img"
+        aria-label="Ilustração da Helô: mulher de pele morena e cabelo escuro, com blusa azul."
+        focusable="false"
+      >
+        <circle cx="32" cy="32" r="32" fill="#e8f0fc" />
+        <circle cx="32" cy="26" r="11" fill="#8d5524" />
+        <path
+          d="M21 25a11 11 0 0 1 22 0c0-8-4-13-11-13s-11 5-11 13z"
+          fill="#3b2314"
+        />
+        <path d="M11 60a21 21 0 0 1 42 0z" fill="#1351b4" />
+      </svg>
+      <figcaption className="assistente__credito">Gerada por IA</figcaption>
+    </figure>
   );
 }
 

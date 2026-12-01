@@ -451,6 +451,43 @@ html[data-tema="alto-contraste"] .hero::after {
   gap: var(--esp-4);
 }
 
+/* Foto com o crédito escrito no canto inferior direito da própria imagem */
+.foto-creditada {
+  position: relative;
+  margin: 0;
+  overflow: hidden;
+  border-radius: var(--raio-grande);
+  box-shadow: var(--sombra);
+}
+
+.foto-creditada img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.foto-creditada__credito {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  padding: 0.25rem 0.625rem;
+  background: rgba(0, 0, 0, 0.75); /* texto branco legível sobre qualquer foto */
+  border-top-left-radius: var(--raio);
+  color: #fff;
+  font-size: var(--txt-sm);
+  line-height: 1.3;
+}
+
+html[data-tema="alto-contraste"] .foto-creditada__credito {
+  background: #000;
+  border: 1px solid #fff;
+}
+
+.hero__foto {
+  width: 100%;
+  max-width: 32rem;
+}
+
 @media (min-width: 60rem) {
   .hero__interno {
     grid-template-columns: 1.1fr 1fr;
@@ -1387,6 +1424,19 @@ html[data-tema="alto-contraste"] .faixa-saudacao {
   gap: var(--esp-4);
 }
 
+.assistente__figura {
+  flex: none;
+  margin: 0;
+  text-align: center;
+}
+
+.assistente__credito {
+  margin-top: 0.125rem;
+  font-size: var(--txt-sm);
+  line-height: 1.2;
+  color: var(--cor-texto-suave);
+}
+
 .assistente__avatar {
   flex: none;
   width: 4rem;
@@ -1507,6 +1557,24 @@ html[data-tema="alto-contraste"] .rodape a {
   border-top: 1px solid rgba(255, 255, 255, 0.2);
   font-size: var(--txt-sm);
   color: #d5deec; /* 12:1 sobre o azul-noite */
+}
+
+.rodape__links li + li {
+  margin-top: var(--esp-2);
+}
+
+.rodape__aviso {
+  display: flex;
+  flex-direction: column;
+  gap: var(--esp-2);
+}
+
+/* Link dentro da frase de créditos: segue o texto, sublinhado */
+.rodape__aviso a {
+  display: inline;
+  min-height: 0;
+  color: inherit;
+  text-decoration: underline;
 }
 
 html[data-tema="alto-contraste"] .rodape__aviso {

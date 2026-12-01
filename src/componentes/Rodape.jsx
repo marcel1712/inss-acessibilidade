@@ -30,13 +30,31 @@ export default function Rodape() {
         <nav aria-label="Links do rodapé" className="rodape__links">
           <ul>
             <li>
-              <a href="#acessibilidade">Declaração de acessibilidade</a>
+              <a
+                href="https://github.com/marcel1712/inss-acessibilidade/blob/main/docs/relatorio-acessibilidade.pdf"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Declaração de acessibilidade (PDF, abre em outra aba)
+              </a>
             </li>
             <li>
-              <a href="#termos">Termos de uso e privacidade</a>
+              <a
+                href="https://www.gov.br/pt-br/termos-de-uso"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Termos de uso e privacidade (abre o site oficial)
+              </a>
             </li>
             <li>
-              <a href="#agencias">Encontrar uma agência</a>
+              <a
+                href="https://www.gov.br/inss/pt-br/canais_atendimento"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                Encontrar uma agência (abre o site oficial)
+              </a>
             </li>
           </ul>
         </nav>
@@ -44,6 +62,15 @@ export default function Rodape() {
       <div className="container rodape__aviso">
         <p>
           Projeto de estudo sobre acessibilidade. Não é o site oficial do INSS.
+        </p>
+        <p>
+          Imagens: logo do INSS (gov.br); foto de{" "}
+          <a
+            href="https://unsplash.com/photos/elderly-woman-smiling-while-looking-at-smartphone-cHbyGVOQspk"
+          >
+            Vitaly Gariev no Unsplash
+          </a>
+          ; ilustração da Helô gerada por IA (Claude, da Anthropic).
         </p>
       </div>
     </footer>

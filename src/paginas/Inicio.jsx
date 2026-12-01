@@ -3,6 +3,7 @@ import Icone from "../componentes/Icone.jsx";
 import Acordeao from "../componentes/Acordeao.jsx";
 import Avisos from "../componentes/Avisos.jsx";
 import ListaServicos from "../componentes/ListaServicos.jsx";
+import fotoIdosaCelular from "../assets/foto-idosa-celular.jpg";
 
 const AVISOS = [
   {
@@ -104,6 +105,20 @@ export default function Inicio({ aoEntrar, referenciaTitulo }) {
             <p className="hero__nota">
               É a mesma conta que você usa em outros serviços do governo.
             </p>
+
+            {/* Foto de banco público. O crédito fica escrito no canto da
+              própria imagem, como pede o checklist, e repetido no rodapé. */}
+            <figure className="foto-creditada hero__foto">
+              <img
+                src={fotoIdosaCelular}
+                width={900}
+                height={506}
+                alt="Senhora de cabelo loiro curto e blusa rosa, sentada no sofá de casa, sorrindo enquanto usa o celular."
+              />
+              <figcaption className="foto-creditada__credito">
+                Foto: Vitaly Gariev / Unsplash
+              </figcaption>
+            </figure>
           </div>
 
           <div className="hero__lateral">
